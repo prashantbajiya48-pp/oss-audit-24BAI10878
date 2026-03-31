@@ -35,7 +35,7 @@ Capstone project analyzing VLC Media Player as an open-source software case stud
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/YOUR_USERNAME/oss-audit-24BAI10878.git
+git clone https://github.com/prashantbajiya48-pp/oss-audit-24BAI10878.git
 
 # 2. Enter the directory
 cd oss-audit-24BAI10878
